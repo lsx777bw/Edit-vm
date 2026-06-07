@@ -1,0 +1,18 @@
+name: Windows VM
+
+on:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+
+    steps:
+      - name: Check sistema
+        run: systeminfo
+
+      - name: Versão Windows
+        run: ver
+
+      - name: Teste
+        run: echo "VM funcionando"
